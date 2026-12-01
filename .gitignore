@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Local datasets, caches, and experiment outputs
+/data/
+/cache/
+/.cache/
+/runs/
+/evidence/
+/artifacts/
+/checkpoints/
+/logs/
+/tensorboard/
+/wandb/
+/AGENTS.md
+
+# Model weights, tensor caches, archives, and media datasets
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.mp4
+*.mov
+*.avi
+*.webm
+*.parquet
+*.arrow
+
+# Local inventory and detailed experiment records
+/MANIFEST.json
+/docs/*
+!/docs/
+!/docs/ARCHITECTURE.md
+!/docs/RESEARCH_NOTES.md
+!/docs/images/
+/docs/images/*
+!/docs/images/*.svg
+
+# Local service units
+/configs/*.service

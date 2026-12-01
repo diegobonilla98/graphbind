@@ -1,0 +1,14 @@
+[
+  {"index":0,"draw":0,"edge":[5,"under",1],"foil":[1,"under",5],"kind":"direction","observed":"The station canopy is over the train."},
+  {"index":8,"draw":0,"edge":[0,"on",2],"foil":[0,"on",5],"kind":"object","observed":"The foreground boat sits on the sand, clear of the water."},
+  {"index":9,"draw":1,"edge":[0,"holding",3],"foil":[5,"holding",3],"second_edge":[5,"holding",4],"second_foil":[0,"holding",4],"kind":"same-category exchange","observed":"Both people hold their own visually distinguishable controller by their respective left-right positions. The generated node attributes also name the holders."},
+  {"index":12,"draw":0,"edge":[6,"on",0],"foil":[6,"on",2],"kind":"object","observed":"The man is sitting on the bench. The car is behind the bench."},
+  {"index":14,"draw":0,"edge":[1,"behind",0],"foil":[0,"behind",1],"kind":"direction","observed":"The taut strand of barbed wire passes in front of the cow."},
+  {"index":17,"draw":1,"edge":[3,"riding",5],"foil":[0,"riding",5],"kind":"same-category actor","observed":"The person in the foreground rides the board. Every background person is separate from it, including the standing person in a gray jacket."},
+  {"index":20,"draw":0,"edge":[0,"behind",3],"foil":[3,"behind",0],"kind":"direction","observed":"The lower-left zebra is in the foreground. The giraffe is behind it."},
+  {"index":21,"draw":1,"edge":[3,"holding",2],"foil":[3,"holding",1],"kind":"object","observed":"The tennis player holds the racket, away from the fence."},
+  {"index":22,"draw":0,"edge":[1,"riding",4],"foil":[1,"riding",5],"kind":"same-category object","observed":"A surfer in the river rides the board in the water. Another board is visible by the people on the concrete bank."},
+  {"index":26,"draw":0,"edge":[3,"above",2],"foil":[2,"above",3],"kind":"direction","observed":"Several of the depicted gulls are flying above the water."},
+  {"index":28,"draw":0,"edge":[2,"riding",1],"foil":[1,"riding",2],"kind":"direction","observed":"The surfer has his feet on the board and is riding it."},
+  {"index":29,"draw":0,"edge":[2,"above",3],"foil":[3,"above",2],"kind":"direction","observed":"The kite is visibly up and left of the person."}
+]

@@ -1,0 +1,30 @@
+{
+  "train_path": "data/image_autoencoder/features/train.jsonl",
+  "val_path": "data/image_autoencoder/features/val.jsonl",
+  "vocabulary_path": "configs/image_ontology.json",
+  "output_dir": "runs/image_autoencoder",
+  "input_kind": "pooled",
+  "normalize_targets": true,
+  "device": "auto",
+  "seed": 17,
+  "batch_size": 32,
+  "decoder_epochs": 3,
+  "parser_epochs": 5,
+  "joint_epochs": 12,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "graph_weight": 1.0,
+  "joint_graph_weight": 0.0,
+  "kl_weight": 0.01,
+  "estimator": "reinforce",
+  "policy_samples": 4,
+  "amp": true,
+  "require_reviewed_validation": false,
+  "model": {
+    "backbone": "siglip2", "backbone_tuning": "frozen", "mode": "strict",
+    "max_nodes": 32, "dim": 256, "heads": 8, "parser_layers": 3,
+    "graph_layers": 3, "output_dim": 512, "dropout": 0.0,
+    "temperature_start": 1.0, "temperature_end": 0.3,
+    "stochastic_bottleneck": false, "semantic_initialization": false
+  }
+}

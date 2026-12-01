@@ -1,0 +1,23 @@
+{
+  "seed": 20261130,
+  "target": "final",
+  "mode": "graph",
+  "warm_families": 128,
+  "online_families": 48,
+  "held_families": 32,
+  "cap": 192,
+  "temperature": 0.85,
+  "samples": 4,
+  "batch_size": 8,
+  "update_images": 2,
+  "updates": 24,
+  "rank": 8,
+  "ridge": 0.12,
+  "actor_lr": 1.5e-05,
+  "decoder_lr": 0.00045,
+  "kl": 0.01,
+  "failure_cost": 0.25,
+  "wall_seconds": 4000,
+  "replay_from": "runs/nla_natural_20261130",
+  "calibrate_ridge": true
+}

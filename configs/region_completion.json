@@ -1,0 +1,17 @@
+{
+  "discovery_dir": "runs/discovery_20261102/parallel",
+  "output_dir": "runs/region_completion_20261102",
+  "cache_dir": ".cache/region_completion_v2",
+  "ledger_path": ".cache/region_completion_v2/budget.sqlite3",
+  "allow_paid_calls": true,
+  "image_ids": ["000000000025", "000000000009", "000000000030", "000000000034"],
+  "batch_size": 32,
+  "workers": 12,
+  "crop_reasoning_effort": "low",
+  "max_calls": 140,
+  "max_usd": 2.0,
+  "requests_per_minute": 60,
+  "max_output_tokens": 16384,
+  "teacher": {"provider": "openai", "model": "gpt-6-luna", "input_usd_per_million": 0.10,
+    "output_usd_per_million": 0.50, "reasoning_effort": "medium"}
+}

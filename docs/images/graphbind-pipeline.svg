@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">GraphBind research pipeline</title><desc id="desc">An image becomes frozen visual features, a parser emits a discrete graph, and a graph-only decoder reconstructs the visual features.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101c2c"/><stop offset="1" stop-color="#172b3b"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#7dd3c7"/></marker></defs>
+<rect width="1200" height="430" rx="28" fill="url(#bg)"/>
+<text x="56" y="58" fill="#b9c9d6" font-family="Inter,Arial,sans-serif" font-size="16" letter-spacing="3">THE GRAPH BOTTLENECK</text>
+<g font-family="Inter,Arial,sans-serif">
+<rect x="55" y="118" width="230" height="190" rx="20" fill="#20384a" stroke="#37566c"/>
+<rect x="82" y="156" width="92" height="82" rx="9" fill="#d5e3df"/><circle cx="111" cy="182" r="13" fill="#f2bd77"/><path d="M84 226l25-26 20 17 20-29 25 38z" fill="#527f78"/><text x="82" y="273" fill="#f0f5f7" font-size="20" font-weight="700">Image</text><text x="82" y="296" fill="#adc0cb" font-size="14">pixels in</text>
+<rect x="344" y="118" width="230" height="190" rx="20" fill="#20384a" stroke="#37566c"/>
+<g fill="#76bcb2"><rect x="378" y="158" width="25" height="58" rx="5"/><rect x="412" y="143" width="25" height="73" rx="5"/><rect x="446" y="174" width="25" height="42" rx="5"/><rect x="480" y="151" width="25" height="65" rx="5"/></g><text x="372" y="255" fill="#f0f5f7" font-size="20" font-weight="700">Frozen visual</text><text x="372" y="280" fill="#adc0cb" font-size="14">features</text>
+<rect x="633" y="118" width="230" height="190" rx="20" fill="#20384a" stroke="#37566c"/>
+<circle cx="706" cy="173" r="25" fill="#efb96f"/><circle cx="790" cy="173" r="25" fill="#86c6bb"/><circle cx="748" cy="242" r="25" fill="#9ab4e7"/><path d="M728 183l43 0M720 193l20 30M780 194l-20 30" stroke="#d7e5ea" stroke-width="4"/><text x="662" y="282" fill="#f0f5f7" font-size="20" font-weight="700">Discrete scene graph</text>
+<rect x="922" y="118" width="230" height="190" rx="20" fill="#20384a" stroke="#37566c"/>
+<path d="M963 184h34l18 18h35M966 223h42l16-18h37M967 260h36l20-16h38" fill="none" stroke="#9ab4e7" stroke-width="7" stroke-linecap="round"/><text x="950" y="282" fill="#f0f5f7" font-size="20" font-weight="700">Graph decoder</text>
+<path d="M287 213h48M576 213h48M865 213h48" stroke="#7dd3c7" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1035 334 C980 391 465 391 430 334" fill="none" stroke="#efb96f" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#arrow)"/><text x="603" y="386" fill="#efc58d" font-size="16" text-anchor="middle">reconstruction loss trains the graph representation</text>
+</g></svg>

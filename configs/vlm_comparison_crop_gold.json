@@ -1,0 +1,415 @@
+{
+  "scope": "40 assistant-authored coarse visual label checks, fixed before inspecting local-model outputs. Some mixed/tiny crops admit broad alternatives. Not independent human ground truth. Exact normalized alias matching; inspect disagreements manually.",
+  "images": {
+    "000000000009": [
+      {
+        "region_id": "r0000",
+        "accepted_labels": [
+          "nut",
+          "nuts",
+          "almond",
+          "hazelnut"
+        ]
+      },
+      {
+        "region_id": "r0001",
+        "accepted_labels": [
+          "meatball",
+          "meat patty",
+          "cooked meat patty",
+          "patty",
+          "fritter",
+          "food patty"
+        ]
+      },
+      {
+        "region_id": "r0002",
+        "accepted_labels": [
+          "nut",
+          "almond",
+          "nuts"
+        ]
+      },
+      {
+        "region_id": "r0003",
+        "accepted_labels": [
+          "muffin",
+          "cookie",
+          "baked good",
+          "baked item",
+          "cake"
+        ]
+      },
+      {
+        "region_id": "r0038",
+        "accepted_labels": [
+          "food arrangement",
+          "meal",
+          "bento lunchbox scene",
+          "bento box",
+          "lunchbox",
+          "mixed food region",
+          "food scene",
+          "mixed region",
+          "food tray"
+        ]
+      },
+      {
+        "region_id": "r0039",
+        "accepted_labels": [
+          "broccoli",
+          "broccoli florets",
+          "broccoli floret cluster",
+          "broccoli cluster"
+        ]
+      },
+      {
+        "region_id": "r0040",
+        "accepted_labels": [
+          "bread",
+          "bread roll",
+          "roll",
+          "torn bread"
+        ]
+      },
+      {
+        "region_id": "r0041",
+        "accepted_labels": [
+          "pineapple",
+          "pineapple chunk",
+          "fruit",
+          "fruit piece",
+          "fruit chunk"
+        ]
+      }
+    ],
+    "000000000025": [
+      {
+        "region_id": "r0000",
+        "accepted_labels": [
+          "giraffe"
+        ]
+      },
+      {
+        "region_id": "r0001",
+        "accepted_labels": [
+          "woodland scene",
+          "scene",
+          "mixed scene",
+          "mixed region",
+          "woodland",
+          "giraffe and tree",
+          "tree and giraffe",
+          "landscape",
+          "vegetation scene"
+        ]
+      },
+      {
+        "region_id": "r0002",
+        "accepted_labels": [
+          "branch",
+          "tree branch"
+        ]
+      },
+      {
+        "region_id": "r0003",
+        "accepted_labels": [
+          "giraffe",
+          "giraffe neck",
+          "giraffe head and neck",
+          "neck",
+          "head and neck"
+        ]
+      },
+      {
+        "region_id": "r0011",
+        "accepted_labels": [
+          "giraffe"
+        ]
+      },
+      {
+        "region_id": "r0012",
+        "accepted_labels": [
+          "giraffe",
+          "giraffe neck",
+          "neck",
+          "giraffe head and neck",
+          "head and neck"
+        ]
+      },
+      {
+        "region_id": "r0014",
+        "accepted_labels": [
+          "woodland scene",
+          "scene",
+          "mixed scene",
+          "mixed region",
+          "woodland",
+          "giraffe and tree",
+          "tree and giraffe",
+          "landscape",
+          "vegetation scene"
+        ]
+      },
+      {
+        "region_id": "r0015",
+        "accepted_labels": [
+          "tail",
+          "giraffe tail",
+          "hindquarters",
+          "giraffe hindquarters",
+          "giraffe rear",
+          "rear",
+          "hindquarters and tail"
+        ]
+      }
+    ],
+    "000000000030": [
+      {
+        "region_id": "r0000",
+        "accepted_labels": [
+          "ledge",
+          "sill",
+          "window sill",
+          "windowsill",
+          "white ledge",
+          "vase base"
+        ]
+      },
+      {
+        "region_id": "r0001",
+        "accepted_labels": [
+          "vase",
+          "flower vase"
+        ]
+      },
+      {
+        "region_id": "r0002",
+        "accepted_labels": [
+          "bouquet",
+          "flowers",
+          "flower arrangement",
+          "flower bouquet",
+          "floral arrangement"
+        ]
+      },
+      {
+        "region_id": "r0003",
+        "accepted_labels": [
+          "background",
+          "bokeh",
+          "blurred background",
+          "highlight",
+          "light",
+          "unknow",
+          "background blur"
+        ]
+      },
+      {
+        "region_id": "r0010",
+        "accepted_labels": [
+          "vase",
+          "flower vase"
+        ]
+      },
+      {
+        "region_id": "r0011",
+        "accepted_labels": [
+          "bouquet",
+          "flowers",
+          "flower arrangement",
+          "flower bouquet",
+          "floral arrangement"
+        ]
+      },
+      {
+        "region_id": "r0012",
+        "accepted_labels": [
+          "flowers",
+          "flower cluster",
+          "white flowers",
+          "bouquet",
+          "flower arrangement",
+          "white flower cluster"
+        ]
+      },
+      {
+        "region_id": "r0013",
+        "accepted_labels": [
+          "flowers",
+          "flower cluster",
+          "roses",
+          "rose cluster",
+          "rose",
+          "red flowers",
+          "bouquet",
+          "flower arrangement"
+        ]
+      }
+    ],
+    "000000000034": [
+      {
+        "region_id": "r0000",
+        "accepted_labels": [
+          "zebra"
+        ]
+      },
+      {
+        "region_id": "r0001",
+        "accepted_labels": [
+          "neck",
+          "zebra neck",
+          "head and neck",
+          "zebra head and neck",
+          "mane",
+          "zebra mane"
+        ]
+      },
+      {
+        "region_id": "r0002",
+        "accepted_labels": [
+          "zebra"
+        ]
+      },
+      {
+        "region_id": "r0003",
+        "accepted_labels": [
+          "neck",
+          "zebra neck",
+          "head and neck",
+          "zebra head and neck",
+          "mane",
+          "zebra mane"
+        ]
+      },
+      {
+        "region_id": "r0010",
+        "accepted_labels": [
+          "head",
+          "zebra head",
+          "face",
+          "zebra face"
+        ]
+      },
+      {
+        "region_id": "r0011",
+        "accepted_labels": [
+          "zebra"
+        ]
+      },
+      {
+        "region_id": "r0012",
+        "accepted_labels": [
+          "leg",
+          "zebra leg",
+          "front leg",
+          "foreleg",
+          "zebra foreleg"
+        ]
+      },
+      {
+        "region_id": "r0013",
+        "accepted_labels": [
+          "legs",
+          "zebra legs",
+          "leg",
+          "hind legs",
+          "forelegs",
+          "zebra forelegs",
+          "zebra hind legs"
+        ]
+      }
+    ],
+    "000000000036": [
+      {
+        "region_id": "r0000",
+        "accepted_labels": [
+          "umbrella",
+          "parasol"
+        ]
+      },
+      {
+        "region_id": "r0001",
+        "accepted_labels": [
+          "bracelet",
+          "bangle",
+          "wristband",
+          "wrist",
+          "arm",
+          "forearm"
+        ]
+      },
+      {
+        "region_id": "r0002",
+        "accepted_labels": [
+          "person",
+          "woman"
+        ]
+      },
+      {
+        "region_id": "r0003",
+        "accepted_labels": [
+          "neck",
+          "chest",
+          "upper chest",
+          "neck and chest",
+          "torso",
+          "skin"
+        ]
+      },
+      {
+        "region_id": "r0030",
+        "accepted_labels": [
+          "dress",
+          "garment",
+          "clothing",
+          "fabric",
+          "swimsuit",
+          "bodice"
+        ]
+      },
+      {
+        "region_id": "r0031",
+        "accepted_labels": [
+          "person",
+          "woman",
+          "torso",
+          "upper body",
+          "person torso",
+          "woman torso",
+          "dress"
+        ]
+      },
+      {
+        "region_id": "r0034",
+        "accepted_labels": [
+          "fabric",
+          "dress",
+          "clothing",
+          "garment",
+          "image fragment",
+          "narrow strip",
+          "unknow",
+          "mixed region",
+          "region",
+          "fragment"
+        ]
+      },
+      {
+        "region_id": "r0037",
+        "accepted_labels": [
+          "fabric",
+          "dress",
+          "clothing",
+          "garment",
+          "image fragment",
+          "narrow strip",
+          "unknow",
+          "mixed region",
+          "region",
+          "fragment"
+        ]
+      }
+    ]
+  }
+}

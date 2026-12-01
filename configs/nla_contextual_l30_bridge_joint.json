@@ -1,0 +1,61 @@
+{
+  "seed": 20261130,
+  "updates": 2048,
+  "update_images": 2,
+  "samples": 3,
+  "temperature": 0.85,
+  "cap": 192,
+  "wire": "lines",
+  "rank": 8,
+  "stages": [
+    [
+      128,
+      256
+    ],
+    [
+      512,
+      1024
+    ],
+    [
+      2048,
+      4096
+    ]
+  ],
+  "stat_families": 96,
+  "warm_families": 0,
+  "warm_updates": 0,
+  "warm_batch": 4,
+  "context_target": {
+    "layer": 30,
+    "slots": 1,
+    "protocol_checkpoint": "runs/nla_spatial_joint_20261130/step-002048.pt",
+    "warm_archive": "runs/nla_representation_study_20261201/paired.pt",
+    "visual_bridge": "runs/nla_contextual_bridge_fit_20261201/bridge.pt",
+    "decoder_warm_checkpoint": "runs/nla_contextual_l30_bridge_20261201/step-000000.pt",
+    "actor_warm_checkpoint": "runs/nla_contextual_l30_bridge_20261201/step-000000.pt"
+  },
+  "validation_families": 48,
+  "validation_batch": 6,
+  "initial_validation_families": 16,
+  "validation_steps": [
+    0,
+    8,
+    32,
+    64,
+    128
+  ],
+  "validation_interval": 128,
+  "checkpoint_interval": 32,
+  "actor_lr": 1.5e-05,
+  "decoder_adapter_lr": 2e-05,
+  "decoder_head_lr": 0.0001,
+  "log_reconstruction_cost": true,
+  "kl": 0.01,
+  "failure_cost": 0.025,
+  "max_wall_hours": 26,
+  "minimum_available_ram_gib": 20,
+  "maximum_new_swap_gib": 0.25,
+  "confirmation_families": 32,
+  "dominate_failed_transmissions": true,
+  "memory_wait_seconds": 180
+}

@@ -1,0 +1,29 @@
+{
+  "source_run": "/home/boni/projects/graphbind/runs/pretraining_symbolic_control_20261103_v9",
+  "vocabulary": "/home/boni/projects/graphbind/data/pretraining/external_v1/vocabulary.json",
+  "semantic_vectors": "/home/boni/projects/graphbind/data/pretraining/label_semantics_v1/vectors.pt",
+  "output_dir": "/home/boni/projects/graphbind/runs/graph_feature_probe_20261103_v12",
+  "seed": 20261103,
+  "device": "cuda",
+  "amp": true,
+  "telegram": true,
+  "resume": false,
+  "benchmark_only": false,
+  "epochs": 8,
+  "learning_rate": 0.001,
+  "grid_size": 4,
+  "model": {
+    "backbone": "siglip2",
+    "backbone_tuning": "frozen",
+    "mode": "strict",
+    "dim": 64,
+    "heads": 4,
+    "graph_layers": 1,
+    "parser_layers": 1,
+    "max_nodes": 704,
+    "output_dim": 128,
+    "dropout": 0.0,
+    "semantic_initialization": false
+  },
+  "label_initialization": "frozen_siglip_text"
+}

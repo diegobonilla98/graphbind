@@ -1,0 +1,19 @@
+{
+  "source_run": "/home/boni/projects/graphbind/runs/region_pretraining_20261103_v18",
+  "source_vocabulary": "/home/boni/projects/graphbind/data/pretraining/external_v1/vocabulary.json",
+  "output_dir": "/home/boni/projects/graphbind/runs/concept_autoencoder_20261104_v22",
+  "seed": 20261104,
+  "semantic_budget": 8,
+  "minimum_attribute_support": 3,
+  "rank": 16,
+  "logit_scale": 40.0,
+  "ridge_candidates": [0.0001, 0.001, 0.01, 0.1, 1.0],
+  "joint_epochs": 3,
+  "batch_size": 32,
+  "independent_samples": 2,
+  "learning_rate": 0.0001,
+  "reference_kl_weight": 0.03,
+  "cpu_threads": 4,
+  "telegram": true,
+  "automatic_scaling": false
+}

@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    {"id": "dog1", "label": "dog", "attributes": []},
+    {"id": "cat1", "label": "cat", "attributes": []}
+  ],
+  "edges": [
+    {"source": "dog1", "target": "cat1", "predicate": "chases", "status": "present"}
+  ]
+}

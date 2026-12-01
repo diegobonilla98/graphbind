@@ -1,0 +1,12 @@
+{
+  "original_run": "runs/bulk_luna_batch_20261103",
+  "output_dir": "runs/batch_cpu_recovery_20261104",
+  "target_images": 1000,
+  "max_usd": 50,
+  "poll_seconds": 60,
+  "telegram": true,
+  "gpu_discovery_enabled": true,
+  "dataset_expansion": true,
+  "audit_all_canonical_edges": true,
+  "max_open_images": 100
+}

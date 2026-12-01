@@ -1,0 +1,12 @@
+[
+  {"index":7,"policy":"reference","draw":0,"edge":[3,"under",1],"foil":[1,"under",3],"observed":"The skateboard is below the airborne skater."},
+  {"index":10,"policy":"reference","draw":0,"edge":[4,"above",3],"foil":[3,"above",4],"observed":"The yellow parasol extends upward above the visible table."},
+  {"index":11,"policy":"reference","draw":0,"edge":[0,"above",1],"foil":[1,"above",0],"observed":"The large arched upper window is above the central wall clock in the image."},
+  {"index":13,"policy":"reference","draw":1,"edge":[1,"in front of",0],"foil":[0,"in front of",1],"observed":"The foreground parked car is on the street in front of the arched building."},
+  {"index":16,"policy":"joint","draw":0,"edge":[0,"on",8],"foil":[0,"on",1],"observed":"The child is seated on the long skateboard on the pavement, apart from the bicycle to the left."},
+  {"index":18,"policy":"reference","draw":0,"edge":[4,"on",6],"foil":[4,"on",0],"observed":"The skier in yellow is on the snowy slope, away from the overhead chairs."},
+  {"index":19,"policy":"reference","draw":1,"edge":[1,"above",0],"foil":[0,"above",1],"observed":"The tiled building roof sits above the foreground bench in the image."},
+  {"index":23,"policy":"reference","draw":0,"edge":[1,"has",3],"foil":[0,"has",3],"observed":"The license plate is attached to the front of the bus, separate from the bus stop."},
+  {"index":25,"policy":"reference","draw":1,"edge":[2,"above",6],"foil":[6,"above",2],"observed":"The bright chandelier is suspended from the ceiling above the floor-mounted statue's center."},
+  {"index":31,"policy":"joint","draw":0,"edge":[3,"kicking",2],"foil":[4,"kicking",2],"observed":"The nearer white-uniformed player has the foot at the ball. The other player is behind with a raised arm."}
+]

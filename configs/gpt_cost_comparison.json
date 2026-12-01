@@ -1,0 +1,63 @@
+{
+  "tasks_dir": "runs/vlm_comparison_20261102/tasks",
+  "baseline_dir": "runs/vlm_comparison_20261102/luna",
+  "baseline_cache": "runs/vlm_comparison_20261102/luna_cache",
+  "output_dir": "runs/gpt_cost_comparison_20261103",
+  "cache_dir": ".cache/gpt_cost_comparison_20261103",
+  "ledger_path": ".cache/gpt_cost_comparison_20261103/budget.sqlite3",
+  "allow_paid_calls": true,
+  "max_calls": 90,
+  "max_usd": 0.25,
+  "requests_per_minute": 60,
+  "workers": 6,
+  "variants": {
+    "luna_low": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5,
+      "cached_input_usd_per_million": 0.01
+    },
+    "luna_none": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "none",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5,
+      "cached_input_usd_per_million": 0.01
+    },
+    "luna_medium": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "medium",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5,
+      "cached_input_usd_per_million": 0.01
+    },
+    "gpt5_nano_minimal": {
+      "provider": "openai",
+      "model": "gpt-5-nano",
+      "reasoning_effort": "minimal",
+      "input_usd_per_million": 0.05,
+      "output_usd_per_million": 0.4,
+      "cached_input_usd_per_million": 0.005
+    },
+    "gpt54_nano_none": {
+      "provider": "openai",
+      "model": "gpt-5.4-nano",
+      "reasoning_effort": "none",
+      "input_usd_per_million": 0.2,
+      "output_usd_per_million": 1.25,
+      "cached_input_usd_per_million": 0.02
+    },
+    "luna_none_compact": {
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "none",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5,
+      "cached_input_usd_per_million": 0.01
+    }
+  }
+}

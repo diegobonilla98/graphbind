@@ -1,0 +1,478 @@
+{
+  "scope": "50 visually checked development-image facts; gold answers excluded from model prompts. Not a held-out accuracy benchmark.",
+  "images": {
+    "000000000009": [
+      {
+        "id": "broccoli",
+        "question": "Is broccoli visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "broccoli_color",
+        "question": "What is the main color of the broccoli?",
+        "options": [
+          "green",
+          "red",
+          "white"
+        ],
+        "expected": "green"
+      },
+      {
+        "id": "yellow_tray",
+        "question": "Is there a yellow food compartment?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "pink_tray",
+        "question": "Are pink food compartments visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "nuts",
+        "question": "Are small nut-like pieces visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "fruit",
+        "question": "Are pale yellow fruit pieces visible in a pink compartment?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "broccoli_container",
+        "question": "Which colored compartment contains the broccoli?",
+        "options": [
+          "yellow",
+          "pink",
+          "blue"
+        ],
+        "expected": "yellow"
+      },
+      {
+        "id": "broccoli_position",
+        "question": "Is the large brown patty-like food to the left or right of the broccoli?",
+        "options": [
+          "left",
+          "right"
+        ],
+        "expected": "left"
+      },
+      {
+        "id": "animal",
+        "question": "Is a giraffe visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "separated",
+        "question": "Are different foods separated by compartment walls?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      }
+    ],
+    "000000000025": [
+      {
+        "id": "giraffe_count",
+        "question": "How many separate giraffes are visible, counting partly visible individuals?",
+        "options": [
+          "one",
+          "two",
+          "three"
+        ],
+        "expected": "two"
+      },
+      {
+        "id": "standing_side",
+        "question": "Is the giraffe with the large visible standing body on the left or right of the other giraffe?",
+        "options": [
+          "left",
+          "right"
+        ],
+        "expected": "right"
+      },
+      {
+        "id": "partial_side",
+        "question": "Is the partly visible low giraffe on the left or right of the standing giraffe?",
+        "options": [
+          "left",
+          "right"
+        ],
+        "expected": "left"
+      },
+      {
+        "id": "all_bodies",
+        "question": "Are both giraffes entire bodies and all legs clearly visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "pattern",
+        "question": "What coat pattern is visible on the giraffes?",
+        "options": [
+          "patches",
+          "stripes",
+          "uniform"
+        ],
+        "expected": "patches"
+      },
+      {
+        "id": "neck",
+        "question": "Does the standing giraffe have an elongated neck?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "log",
+        "question": "Is a horizontal log visible in the foreground?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "tree",
+        "question": "Is a branching tree visible near the standing giraffe?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "flowers",
+        "question": "Is the central main subject a vase of flowers?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "relative_height",
+        "question": "Is the partly visible giraffe head lower in the image than the standing giraffe head?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      }
+    ],
+    "000000000030": [
+      {
+        "id": "vase",
+        "question": "Is a vase visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "vase_color",
+        "question": "What is the main color of the vase?",
+        "options": [
+          "white",
+          "black",
+          "blue"
+        ],
+        "expected": "white"
+      },
+      {
+        "id": "red_flowers",
+        "question": "Are red or deep pink flowers visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "white_flowers",
+        "question": "Are white or cream flowers visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "support",
+        "question": "What supports the vase?",
+        "options": [
+          "a white ledge",
+          "a persons hand",
+          "grass"
+        ],
+        "expected": "a white ledge"
+      },
+      {
+        "id": "fluting",
+        "question": "Does the vase show vertical fluting or ridges?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "background",
+        "question": "What is the main background vegetation color?",
+        "options": [
+          "green",
+          "red",
+          "purple"
+        ],
+        "expected": "green"
+      },
+      {
+        "id": "person",
+        "question": "Is a person visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "containment",
+        "question": "Are the flower stems arranged in the vase?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "multiple",
+        "question": "Are there multiple visibly separate flower heads?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      }
+    ],
+    "000000000034": [
+      {
+        "id": "zebra_count",
+        "question": "How many zebras are visible?",
+        "options": [
+          "one",
+          "two",
+          "three"
+        ],
+        "expected": "one"
+      },
+      {
+        "id": "pattern",
+        "question": "What coat pattern is visible?",
+        "options": [
+          "stripes",
+          "patches",
+          "uniform"
+        ],
+        "expected": "stripes"
+      },
+      {
+        "id": "head",
+        "question": "Is the zebra head lowered toward the ground or raised toward the sky?",
+        "options": [
+          "lowered",
+          "raised"
+        ],
+        "expected": "lowered"
+      },
+      {
+        "id": "ground",
+        "question": "What covers most of the ground?",
+        "options": [
+          "green grass",
+          "snow",
+          "sand"
+        ],
+        "expected": "green grass"
+      },
+      {
+        "id": "mane",
+        "question": "Is a short upright mane visible along the neck?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "person",
+        "question": "Is a person visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "legs",
+        "question": "Are legs visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "body_crop",
+        "question": "Does part of the zebra body extend outside the left image boundary?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "coat_colors",
+        "question": "Which coat color combination is visible?",
+        "options": [
+          "black and white",
+          "red and green",
+          "solid brown"
+        ],
+        "expected": "black and white"
+      },
+      {
+        "id": "eye",
+        "question": "Is an eye visible on the near side of the head?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      }
+    ],
+    "000000000036": [
+      {
+        "id": "people",
+        "question": "How many people are visible?",
+        "options": [
+          "one",
+          "two",
+          "three"
+        ],
+        "expected": "one"
+      },
+      {
+        "id": "umbrella",
+        "question": "Is an open umbrella visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "umbrella_color",
+        "question": "What is the main umbrella color?",
+        "options": [
+          "pink",
+          "yellow",
+          "black"
+        ],
+        "expected": "pink"
+      },
+      {
+        "id": "holding",
+        "question": "Is the person holding the umbrella shaft?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "umbrella_position",
+        "question": "Is most of the umbrella canopy behind or in front of the person?",
+        "options": [
+          "behind",
+          "in front"
+        ],
+        "expected": "behind"
+      },
+      {
+        "id": "hair",
+        "question": "Is the persons hair mainly dark or blond?",
+        "options": [
+          "dark",
+          "blond"
+        ],
+        "expected": "dark"
+      },
+      {
+        "id": "clothes",
+        "question": "Does the garment have a multicolored floral pattern?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "water",
+        "question": "Is blue water visible in the background?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      },
+      {
+        "id": "animal",
+        "question": "Is a zebra visible?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "no"
+      },
+      {
+        "id": "face",
+        "question": "Is the person smiling?",
+        "options": [
+          "yes",
+          "no"
+        ],
+        "expected": "yes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "image_dir": "/mnt/hdd/coco2017/train2017",
+  "output_dir": "runs/dataset_pilot_economy_20261103",
+  "sample_size": 15,
+  "export_stage": "finalized",
+  "seed": 20261103,
+  "exclude_ids": [
+    "000000000009",
+    "000000000025",
+    "000000000030",
+    "000000000034"
+  ],
+  "discovery_config": "configs/discovery.json",
+  "allow_paid_calls": false,
+  "cache_dir": ".cache/dataset_pilot_economy_v4",
+  "ledger_path": ".cache/dataset_pilot_economy_v4/budget.sqlite3",
+  "max_calls": 650,
+  "max_usd": 8.0,
+  "requests_per_minute": 60,
+  "image_workers": 3,
+  "crop_workers": 4,
+  "batch_size": 32,
+  "max_output_tokens": 24576,
+  "teacher": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "input_usd_per_million": 0.1,
+    "output_usd_per_million": 0.5,
+    "reasoning_effort": "medium"
+  },
+  "crop_reasoning_effort": "none",
+  "compact_context": true
+}

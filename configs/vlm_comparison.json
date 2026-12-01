@@ -1,0 +1,15 @@
+{
+  "output_dir": "runs/vlm_comparison_20261102",
+  "image_ids": ["000000000009", "000000000025", "000000000030", "000000000034", "000000000036"],
+  "facts_path": "configs/vlm_comparison_facts.json",
+  "local_model": "qwen3_vl_2b",
+  "seed": 17,
+  "max_model_len": 32768,
+  "max_num_seqs": 5,
+  "cpu_threads": 4,
+  "models": {
+    "qwen3_vl_2b": {"path": "/home/boni/.cache/huggingface/hub/models--Qwen--Qwen3-VL-2B-Instruct/snapshots/89644892e4d85e24eaac8bacfd4f463576704203", "model_impl": "auto", "gpu_memory_utilization": 0.30},
+    "qwen36_35b_a3b": {"path": "/home/boni/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B/snapshots/995ad96eacd98c81ed38be0c5b274b04031597b0", "model_impl": "auto", "gpu_memory_utilization": 0.82},
+    "gemma4_12b": {"path": "/home/boni/.cache/huggingface/hub/models--google--gemma-4-12B-it/snapshots/5926caa4ec0cac5cbfadaf4077420520de1d5205", "model_impl": "transformers", "gpu_memory_utilization": 0.50}
+  }
+}

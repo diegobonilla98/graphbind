@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphbind-research"
+version = "0.1.0"
+description = "Research code for reconstructing frozen visual features from discrete scene graphs"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.5,<3", "numpy>=1.26,<3", "scipy>=1.12,<2", "pillow>=10", "pydantic>=2.8,<3", "requests>=2.32,<3"]
+
+[project.optional-dependencies]
+pretrained = ["transformers>=4.57,<6", "safetensors>=0.4", "sentencepiece>=0.2"]
+latent_graph = ["transformers>=5,<6", "safetensors>=0.4", "lm-format-enforcer>=0.11,<0.12"]
+relational_reset = ["transformers>=5,<6", "safetensors>=0.4", "lm-format-enforcer>=0.11,<0.12", "igraph==1.0.0", "texttable>=1.6,<2"]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["graphbind*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

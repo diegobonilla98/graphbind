@@ -1,0 +1,32 @@
+{
+  "device": "cuda:0",
+  "half": true,
+  "cpu_threads": 4,
+  "output_dir": "runs/discovery_20261102",
+  "images": [
+    "/mnt/hdd/coco2017/train2017/000000000009.jpg",
+    "/mnt/hdd/coco2017/train2017/000000000025.jpg",
+    "/mnt/hdd/coco2017/train2017/000000000030.jpg",
+    "/mnt/hdd/coco2017/train2017/000000000034.jpg"
+  ],
+  "warmup_rounds": 1,
+  "measured_rounds": 3,
+  "parallel_modes": [false, true],
+  "merge": {
+    "duplicate_iou": 0.80,
+    "nested_intersection_over_smaller": 0.98,
+    "nested_max_area_ratio": 0.95
+  },
+  "yoloe": {
+    "checkpoint": "/home/boni/projects/graphbind/.cache/discovery/yoloe-26m-seg-pf.pt",
+    "image_size": 640,
+    "confidence": 0.05,
+    "max_detections": 300
+  },
+  "pfrpn": {
+    "config_path": "/home/boni/projects/graphbind/.cache/discovery/vendor/PF-RPN/configs/pf-rpn/pf-rpn_coco-imagenet.py",
+    "checkpoint": "/home/boni/projects/graphbind/.cache/discovery/pf_rpn_weights/pf_rpn_swinb_5p_coco_imagenet.pth",
+    "confidence": 0.05,
+    "max_detections": 900
+  }
+}

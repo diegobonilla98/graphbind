@@ -1,0 +1,25 @@
+{
+  "sources_path": "data/image_autoencoder/sources.jsonl",
+  "vocabulary_path": "configs/image_ontology.json",
+  "output_dir": "data/image_autoencoder",
+  "cache_dir": ".cache/image_annotation",
+  "ledger_path": ".cache/image_annotation/budget.sqlite3",
+  "allow_paid_calls": false,
+  "max_images": 5000,
+  "max_calls": 20000,
+  "max_usd": 50.0,
+  "requests_per_minute": 60,
+  "workers": 6,
+  "max_nodes": 32,
+  "max_output_tokens": 8192,
+  "generator": {
+    "provider": "openai", "model": "gpt-6-luna",
+    "input_usd_per_million": 0.10, "output_usd_per_million": 0.50,
+    "reasoning_effort": "low"
+  },
+  "reviewer": {
+    "provider": "openai", "model": "gpt-6-luna",
+    "input_usd_per_million": 0.10, "output_usd_per_million": 0.50,
+    "reasoning_effort": "low"
+  }
+}

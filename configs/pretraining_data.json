@@ -1,0 +1,13 @@
+{
+  "raw_dir": "data/pretraining/raw",
+  "output_dir": "data/pretraining/external_v1",
+  "coco_root": "/mnt/hdd/coco2017",
+  "bulk_corpus": "runs/bulk_luna_batch_20261103/corpus.json",
+  "legacy_graph_dir": "/mnt/hdd/ImageCOCOGraph/graph_dataset",
+  "development_manifests": ["runs/dataset_pilot_20261103/samples.json"],
+  "target_unique_images": 30000,
+  "seed": 20261103,
+  "near_duplicate_hamming": 4,
+  "download_annotations": true,
+  "allow_training": false
+}
